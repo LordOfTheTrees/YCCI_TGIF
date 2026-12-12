@@ -49,7 +49,6 @@ reference/
 docs/
   Contains documentation files:
   - README_ANALYSIS.md                Technical documentation for developers
-  - tgif_ab_test_results.md           Previous analysis results (if any)
 
 output_chi2/
   Generated output folder for chi-square test results:
